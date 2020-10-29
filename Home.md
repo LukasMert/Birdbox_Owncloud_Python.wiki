@@ -36,3 +36,5 @@ Waarom wifi netwerk
 ### Script
 
 Uitleg dat ze kunnen kiezen meoilijk of makkelijk en de verschillen Script
+
+## Voeding
