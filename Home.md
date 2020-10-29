@@ -10,7 +10,7 @@ Korte oplijsting:
 + Camera module
 + Pir sensor (Bewegingssensor)
 
-
+[Klik hier om naar de onderdelen te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
 
 ## Opbouw
 
