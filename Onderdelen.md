@@ -9,7 +9,7 @@ Ook worden hier de PIR Sensor en de camera module op aangesloten.
 
 Het **Operating System** dat gebruik word is Raspios. Dit is een linuxdistributie die geoptimaliseerd is om op een raspberry pi te gebruiken. Raspios is een fork van Rasbian die als live system op een sd-card kan uitgevoerd worden
 
-### Specifications
+### Specificaties
 
 + Broadcom BCM2711, Quad core Cortex-A72 (ARM v8) 64-bit SoC @ 1.5GHz
 + 2GB, 4GB or 8GB LPDDR4-3200 SDRAM (depending on model)
@@ -35,7 +35,7 @@ De camera module heeft een camera waarmee je beelden kan opnemen.
 
 ![alt text](https://5.imimg.com/data5/WX/SY/MY-9353586/raspberry-pi-camera-module-with-cable-5mp-500x500.jpg)
 
-### Specifications
+### Specificaties
 + Fully Compatible with Both the Model A and Model B Raspberry Pi
 + 5MP Omnivision 5647 Camera Module
 + Still Picture Resolution: 2592 x 1944
