@@ -29,6 +29,23 @@ Het **Operating System** dat gebruik word is Raspios. Dit is een linuxdistributi
 + Power over Ethernet (PoE) enabled (requires separate PoE HAT)
 + Operating temperature: 0 – 50 degrees C ambient
 
-### Camera module Raspberry Pi 4
+## Camera module Raspberry Pi 4
 
-### PIR Sensor (Bewegingssensor) 
+De camera module heeft een camera waarmee je beelden kan opnemen.
+
+![alt text](https://5.imimg.com/data5/WX/SY/MY-9353586/raspberry-pi-camera-module-with-cable-5mp-500x500.jpg)
+### Specifications
++ Fully Compatible with Both the Model A and Model B Raspberry Pi
++ 5MP Omnivision 5647 Camera Module
++ Still Picture Resolution: 2592 x 1944
++ Video: Supports 1080p @ 30fps, 720p @ 60fps and 640x480p 60/90 Recording
++ 15-pin MIPI Camera Serial Interface - Plugs Directly into the Raspberry Pi Board
++ Size: 20 x 25 x 9mm
++ Weight 3g
++ Fully Compatible with many Raspberry Pi cases
+
+### Aansluiting
+![Camera aansluiting](https://ae01.alicdn.com/kf/HTB1AP18SpXXXXb.XpXXq6xXFXXXO/Chinese-Raspberry-Pi-Camera-5mp-Pixels-For-Raspberry-pi-3.jpg)
+
+
+## PIR Sensor (Bewegingssensor) 
