@@ -52,3 +52,12 @@ De camera module heeft een camera waarmee je beelden kan opnemen.
 ## PIR Sensor (Bewegingssensor) 
 
 De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit of niet. Als dit wel het geval is zal de camera beginnen met opnemen.
+
+| HC-SR501 Pin | Raspberry Pi Pin | Raspberry Pi Functie |
+| :---:      |     :---:      |          :---: |
+| GND  | 6 | GND |
+| VCC     | 4  |5V|
+| OUTPUT   | 7  | GPIO 4   |
+
+### Aansluiting
+![PIR Sensor aansluiting](https://cyberpi.nl/wp-content/uploads/2017/09/pir_motion_sensor.png)
