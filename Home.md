@@ -1,15 +1,21 @@
 # Welcome
 
-Hier geven we een korte uitleg over het project
+De bedoeling van dit project is om vogels waar te nemen in een vogelnestje. Dit gebeurd aan de hand van een camera module. 
+Dit word opgenomen en op een externe dataopslag opgeslagen. Deze data kan je ook uitlezen op je pc door middel van owncloud.
+
 ## Onderdelen
 
-korte oplijsting
+Korte oplijsting:
++ Rasberry Pi 4
++ Camera module
++ Pir sensor (Bewegingssensor)
 
-    Rasberry pi
-    Camera module
-    ...
+#### Raspberry Pi 4
 
-Link naar sub pagina met informatie over de onderdelen
+#### Camera module
+
+#### Pir Sensor (Bewegingssensor)
+
 ## Opbouw
 
 Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
