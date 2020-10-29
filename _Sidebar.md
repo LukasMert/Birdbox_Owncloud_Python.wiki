@@ -1,4 +1,4 @@
-**SideBar**
+**BirdBox**
 
 + [Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
 + [Onderdelen](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
