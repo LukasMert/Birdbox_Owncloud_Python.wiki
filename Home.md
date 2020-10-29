@@ -18,7 +18,6 @@ Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
 
 [Klik hier om naar de opbouw te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Opbouw)
 
-Link naar Opbouw
 ## Installatie
 ### Het programma
 
