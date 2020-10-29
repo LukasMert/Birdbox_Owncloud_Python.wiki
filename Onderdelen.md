@@ -34,6 +34,7 @@ Het **Operating System** dat gebruik word is Raspios. Dit is een linuxdistributi
 De camera module heeft een camera waarmee je beelden kan opnemen.
 
 ![alt text](https://5.imimg.com/data5/WX/SY/MY-9353586/raspberry-pi-camera-module-with-cable-5mp-500x500.jpg)
+
 ### Specifications
 + Fully Compatible with Both the Model A and Model B Raspberry Pi
 + 5MP Omnivision 5647 Camera Module
@@ -49,3 +50,5 @@ De camera module heeft een camera waarmee je beelden kan opnemen.
 
 
 ## PIR Sensor (Bewegingssensor) 
+
+De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit of niet. Als dit wel het geval is zal de camera beginnen met opnemen.
