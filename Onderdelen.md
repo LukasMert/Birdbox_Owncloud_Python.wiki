@@ -46,7 +46,7 @@ De camera module heeft een camera waarmee je beelden kan opnemen.
 + Fully Compatible with many Raspberry Pi cases
 
 ### Aansluiting
-![Camera aansluiting](https://ae01.alicdn.com/kf/HTB1AP18SpXXXXb.XpXXq6xXFXXXO/Chinese-Raspberry-Pi-Camera-5mp-Pixels-For-Raspberry-pi-3.jpg)
+![Camera aansluiting](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/blob/main/connect-camera.gif)
 
 
 ## PIR Sensor (Bewegingssensor) 
