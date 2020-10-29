@@ -38,3 +38,5 @@ Waarom wifi netwerk
 Uitleg dat ze kunnen kiezen meoilijk of makkelijk en de verschillen Script
 
 ## Voeding
+
+[Klik hier om naar voeding te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
