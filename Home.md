@@ -1,4 +1,4 @@
-# Welcome
+# Home
 
 De bedoeling van dit project is om vogels waar te nemen in een vogelnestje. Dit gebeurd aan de hand van een camera module. 
 Dit word opgenomen en op een externe dataopslag opgeslagen. Deze data kan je ook uitlezen op je pc door middel van owncloud. Als er een vogel binnenkomt word deze gedetecteerd en zal de camera voor 5 minuten gaan filmen als hij hierna nog aanwezig is zal het opnieuw 5 minuten gaan filmen.
