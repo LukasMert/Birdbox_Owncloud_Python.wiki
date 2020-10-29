@@ -10,11 +10,7 @@ Korte oplijsting:
 + Camera module
 + Pir sensor (Bewegingssensor)
 
-#### Raspberry Pi 4
 
-#### Camera module
-
-#### Pir Sensor (Bewegingssensor)
 
 ## Opbouw
 
