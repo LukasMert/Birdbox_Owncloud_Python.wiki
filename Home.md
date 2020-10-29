@@ -9,6 +9,11 @@ Korte oplijsting:
 + Rasberry Pi 4
 + Camera module
 + Pir sensor (Bewegingssensor)
++ Voeding
+  + Universal Power 12 Volt 7Ah Rechargable
+  + 6V/12V 5A/10A Solar Controller PWM Charge Regulator
+  + DC-DC 5V 3A Power Supply Module Buck Step Down Regulator Module 24V 12V 9V To 5V 
+  + 18V 5A Solar Panel Monocrystalline
 
 [Klik hier om naar de onderdelen te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
 
