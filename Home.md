@@ -1,7 +1,7 @@
 # Welcome
 
 Hier geven we een korte uitleg over het project
-## onderdelen
+## Onderdelen
 
 korte oplijsting
 
