@@ -38,7 +38,7 @@ waaarom file sharing en owncloud gebruiken
 
 Waarom wifi netwerk
 ## Installation Script
-If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own birdBox
+If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own BirdBox
 
 [Click here to go to Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-Script)
 
