@@ -4,7 +4,7 @@
 
 3.  Run the installation script by typing: `./installationscript.sh` and wait a very long time...
 
-4.  Go to `http://IpadresRaspberryPi/owncloud` and you will see this: ...
+4.  Go to `http://IpadresRaspberryPi/owncloud` and you will see a login screen from owncloud
 
 5.  First choose a **username** and **password** for your account and don't touch anything else.
 
