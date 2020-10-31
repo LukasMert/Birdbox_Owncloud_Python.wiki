@@ -1,26 +1,24 @@
-# Voeding
-## Gebruikte onderdelen
-We maken gebruik van een:
+## Used components
+We use one:
 + Universal Power 12 Volt 7Ah Rechargable
 + 6V/12V 5A/10A Solar Controller PWM Charge Regulator
 + DC-DC 5V 3A Power Supply Module Buck Step Down Regulator Module 24V 12V 9V To 5V 
 + 18V 5A Solar Panel Monocrystalline
 
-## Schema
+## Scheme
 
-## Werkingsduur
+## Operating time
 Raspberry pi 4 = 3,4W
-24 uur op een dag
+24 hours a day
 
-__Berekeningen Accu:__
+__calculations battery:__
 
-3.4w x 24 uur = 81.6 Wh
-Omdat vermogen (watt) = spanning (V) maal stroom (A), heeft u per dag met een 12 volt accu dus 81.6/12 = 6,8 Ah nodig.
-Stel, u wilt twee dagen overbruggen. U heeft dan een 12 volt accu van tenminste 2 maal 6.8 = 13,6 Ah nodig. Omdat een loodaccu nooit helemaal mag worden ontladen, maar tot gemiddeld maximaal 50%, heeft u zeker een accu nodig van 30Ah.
+3.4w x 24 hour = 81.6 Wh
+Because power (watts) = voltage (V) times current (A), you need 81.6 / 12 = 6.8 Ah per day with a 12 volt battery.
+Suppose you want to bridge two days. Then you need a 12 volt battery or at least 2 times 6.8 = 13.6 Ah. Because a lead battery may never be completely discharged, but up to an average of a maximum of 50%, you certainly need a battery of 30Ah.
 
-__Berekeningen zonnepanelen:__
-
-Als er na 2 dagen weer 4 uur (vollicht) zon is, dan moet de accu gedurende deze 4 uur weer helemaal worden bijgevuld om de volgende twee zonloze dagen te kunnen overbruggen. Per twee dagen gebruiken we 2 maal 81,6 = 163,2 Wh, dus de capaciteit van het zonnepaneel moet 163,2 Wh / 4 uur = 40,8 Watt zijn. Omdat het vermogen van panelen altijd wordt opgegeven op basis van het theoretisch haalbare vermogen, kiezen we zonnepanelen met wat meer vermogen. 
+__Solar panel calculations:__
+If after 2 days there is 4 hours of (full light) sun again, the battery must be completely refilled during these 4 hours to be able to bridge the next two sunless days. Per two days we use 2 times 81.6 = 163.2 Wh, so the capacity of the solar panel must be 163.2 Wh / 4 hours = 40.8 Watt. Because the power of panels is always stated on the basis of the theoretically achievable power, we choose solar panels with a little more power.
 
 ### Universal Power 12 Volt 35Ah rechargable [Link](https://www.ebay.com/itm/Mighty-Max-12V-35Ah-U1-UPS-Battery-Replaces-30Ah-Yuasa-NPC30-12-NPC-30-12/191117520159?hash=item2c7f7ded1f:g:h3cAAOSwXi1dem6L)
 
@@ -32,22 +30,22 @@ Als er na 2 dagen weer 4 uur (vollicht) zon is, dan moet de accu gedurende deze 
 
 ### 6V/12V 5A/10A Solar Controller PWM Charge Regulator [Link](https://www.banggood.com/6V-or-12V-5A-or-10A-Solar-Controller-PWM-Charge-Regulator-With-Intelligent-LED-Indicator-p-1204284.html?akmClientCountry=BE&p=6M18014358398201604L&cur_warehouse=CN)
 
-+ Oplaadmodus: PWM 
-+ Systeemstroom: 5A / 10A 
-+ Spanning: 6V / 12V 
-+ Ingangsvermogen: ≤30W / ≤60W 
-+ Overbelasting, kortsluiting : 1,5 keer nominale stroom , vijf minuten vrij; vijf minuten om te herstellen 
-+ Nominale spanning nullaststroom: ≤6mA zonnecontroller.
++ Charging mode: PWM 
++ Systemflow: 5A / 10A 
++ Voltage: 6V / 12V 
++ Inputpower: ≤30W / ≤60W 
++ overload, short circuit : 1,5 keer nominale stroom , vijf minuten vrij; vijf minuten om te herstellen 
++ Nominal voltage no-load current: ≤6mA zonnecontroller.
 
 ### DC-DC 5V 3A Power Supply Module Regulator Module 24V 12V 9V To 5V [Link](https://www.banggood.com/5pcs-DC-DC-5V-3A-Power-Supply-Module-Buck-Step-Down-Regulator-Module-24V-12V-9V-To-5V-Fixed-Output-p-1198421.html?p=6M18014358398201604L&cur_warehouse=CN)
 
-+ Ingangsspanning: 7 - 26V 
-+ Uitgangsspanning: 5V 
-+ Uitgangsstroom: 3A (Max), de stroom moet binnen 1,6A worden geregeld voor lange werkdagen 
-+ Conversie-efficiëntie: 96% (Max) 
-+ Uitgangsrimpel: <30mV 
-+ Bedrijfstemperatuur: -40 ℃ - 85 ℃ 
-+ Afmetingen: 22,3 x 17 x 4,2 mm (L x B x H)
++ Input voltage: 7 - 26V 
++ Output voltage: 5V 
++ Output flow: 3A (Max), de stroom moet binnen 1,6A worden geregeld voor lange werkdagen 
++ Conversion efficiency: 96% (Max) 
++ Output ripple: <30mV 
++ Operating temperature: -40 ℃ - 85 ℃ 
++ Size: 22,3 x 17 x 4,2 mm (L x B x H)
 
 ### 18V 5A Solar Panel Monocrystalline [Link](https://www.amazon.com/Renogy-50W-Monocrystalline-Solar-Panel/dp/B00DVPPFDS)
 
