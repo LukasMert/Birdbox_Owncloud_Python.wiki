@@ -25,12 +25,16 @@ Click below to go to an extensive structure. Here you can find every connection
 
 ## Installation
 ### The program
+[Click here to go to Python program](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#the-python-program)
 
 Python programma korte beschrijving
 ### File sharing
+[Click here to go to File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
 
-Waarom file sharing en owncloud gebruiken
+waaarom file sharing en owncloud gebruiken
+
 ### Wifi network
+[Click here to go to Wifi Network](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#wifi-network)
 
 Waarom wifi netwerk
 ## Installation Script
