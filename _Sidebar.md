@@ -6,6 +6,6 @@
   + [Camera module](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#camera-module-raspberry-pi-4)
   + [PIR Sensor ](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#pir-sensor-bewegingssensor)
   + [Voeding](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#voeding)
-+ [Opbouw](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Opbouw)
++ [Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 + [Installatie](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installatie)
 + [Voeding](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
