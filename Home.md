@@ -1,42 +1,42 @@
 # Home
 
-De bedoeling van dit project is om vogels waar te nemen in een vogelnestje. Dit gebeurd aan de hand van een camera module. 
-Dit word opgenomen en op een externe dataopslag opgeslagen. Deze data kan je ook uitlezen op je pc door middel van owncloud. Als er een vogel binnenkomt word deze gedetecteerd en zal de camera voor 5 minuten gaan filmen als hij hierna nog aanwezig is zal het opnieuw 5 minuten gaan filmen.
+The aim of this project is to observe birds in a bird's nest. This is done by means of a camera module.
+This is recorded and stored on an external data storage. You can also read this data on your PC using owncloud. When a bird enters, it will be detected and the camera will film for 5 minutes if it is still present after this, it will film again for 5 minutes.
 
-## Onderdelen
+## Components
 
-Korte oplijsting:
+Short listing:
 + Rasberry Pi 4
 + Camera module
-+ Pir sensor (Bewegingssensor)
-+ Voeding
++ Pir sensor (motionsensor)
++ Power supply
   + Universal Power 12 Volt 7Ah Rechargable
   + 6V/12V 5A/10A Solar Controller PWM Charge Regulator
   + DC-DC 5V 3A Power Supply Module Buck Step Down Regulator Module 24V 12V 9V To 5V 
   + 18V 5A Solar Panel Monocrystalline
 
-[Klik hier om naar de onderdelen te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
+[Click here to go to components](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
 
-## Opbouw
+## Structure
 
 Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
 
-[Klik hier om naar de opbouw te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Opbouw)
+[Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Opbouw)
 
-## Installatie
-### Het programma
+## Installation
+### The programm
 
 Python programma korte beschrijving
 ### File sharing
 
 Waarom file sharing en owncloud gebruiken
-### Wifi netwerk
+### Wifi network
 
 Waarom wifi netwerk
 ### Script
 
-[Klik hier om naar installatie te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installatie)
+[Klik hier om naar installation te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installatie)
 
-## Voeding
+## Power supply
 
-[Klik hier om naar voeding te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
+[Klik hier om naar power suply te gaan](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
