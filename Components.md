@@ -1,12 +1,13 @@
-[Ga terug naar Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
+[Go back to Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
 
 ## Raspberry Pi 4
-De Raspberry Pi is het hart van ons project, vanuit hier gaat al de scripts en het file platform op uitgevoerd worden.
-Ook worden hier de PIR Sensor en de camera module op aangesloten.
+The Raspberry Pi is the heart of our project, from here all the scripts and the file platform will be executed.
+The PIR Sensor and the camera module are also connected here.
+
  
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg/300px-Raspberry_Pi_4_Model_B_-_Side.jpg "Raspberry Pi 4")
 
-Het **Operating System** dat gebruik word is Raspios. Dit is een linuxdistributie die geoptimaliseerd is om op een raspberry pi te gebruiken. Raspios is een fork van Rasbian die als live system op een sd-card kan uitgevoerd worden
+The ** Operating System ** that is used is Raspios. This is a Linux distribution optimized for use on a raspberry pi. Raspios is a fork from Rasbian that can be run as a live system on an SD card
 
 ### Specificaties
 
@@ -30,11 +31,11 @@ Het **Operating System** dat gebruik word is Raspios. Dit is een linuxdistributi
 
 ## Camera module Raspberry Pi 4
 
-De camera module heeft een camera waarmee je beelden kan opnemen.
+The camera module has a camera with which can records video's
 
 ![alt text](https://5.imimg.com/data5/WX/SY/MY-9353586/raspberry-pi-camera-module-with-cable-5mp-500x500.jpg)
 
-### Specificaties
+### Specifications
 + Fully Compatible with Both the Model A and Model B Raspberry Pi
 + 5MP Omnivision 5647 Camera Module
 + Still Picture Resolution: 2592 x 1944
@@ -44,13 +45,13 @@ De camera module heeft een camera waarmee je beelden kan opnemen.
 + Weight 3g
 + Fully Compatible with many Raspberry Pi cases
 
-### Aansluiting
-![Camera aansluiting](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/blob/main/connect-camera.gif)
+### Connections
+![Camera Connection](https://github.com/DriesDebouver/Smart-IoT-Birdhouse/blob/main/connect-camera.gif)
 
 
-## PIR Sensor (Bewegingssensor) 
+## PIR Sensor (Motionsensor) 
 
-De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit of niet. Als dit wel het geval is zal de camera beginnen met opnemen.
+The PIR Sensor is used to see if there is a bird in the birdhouse. If it does, the camera will start recording.
 
 | HC-SR501 Pin | Raspberry Pi Pin | Raspberry Pi Functie |
 | :---:      |     :---:      |          :---: |
@@ -58,11 +59,11 @@ De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit 
 | VCC     | 4  |5V|
 | OUTPUT   | 7  | GPIO 4   |
 
-### Aansluiting
-![PIR Sensor aansluiting](https://cyberpi.nl/wp-content/uploads/2017/09/pir_motion_sensor.png)
+### Connections
+![PIR Sensor connections](https://cyberpi.nl/wp-content/uploads/2017/09/pir_motion_sensor.png)
 
-## Voeding
-### 4.1	Universal Power 12 Volt 35Ah rechargable [Link](https://www.ebay.com/itm/Mighty-Max-12V-35Ah-U1-UPS-Battery-Replaces-30Ah-Yuasa-NPC30-12-NPC-30-12/191117520159?hash=item2c7f7ded1f:g:h3cAAOSwXi1dem6L)
+## Power supply
+### Universal Power 12 Volt 35Ah rechargable [Link](https://www.ebay.com/itm/Mighty-Max-12V-35Ah-U1-UPS-Battery-Replaces-30Ah-Yuasa-NPC30-12-NPC-30-12/191117520159?hash=item2c7f7ded1f:g:h3cAAOSwXi1dem6L)
 
 + Voltage: 12 Volt
 + Amperage: 35 AH
@@ -70,7 +71,7 @@ De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit 
 + 7.68 in x 5.16 in x 7.13 in
 + Weight: 23.15 Lbs
 
-### 4.2	6V/12V 5A/10A Solar Controller PWM Charge Regulator [Link](https://www.banggood.com/6V-or-12V-5A-or-10A-Solar-Controller-PWM-Charge-Regulator-With-Intelligent-LED-Indicator-p-1204284.html?akmClientCountry=BE&p=6M18014358398201604L&cur_warehouse=CN)
+### 6V/12V 5A/10A Solar Controller PWM Charge Regulator [Link](https://www.banggood.com/6V-or-12V-5A-or-10A-Solar-Controller-PWM-Charge-Regulator-With-Intelligent-LED-Indicator-p-1204284.html?akmClientCountry=BE&p=6M18014358398201604L&cur_warehouse=CN)
 
 + Oplaadmodus: PWM 
 + Systeemstroom: 5A / 10A 
@@ -79,7 +80,7 @@ De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit 
 + Overbelasting, kortsluiting : 1,5 keer nominale stroom , vijf minuten vrij; vijf minuten om te herstellen 
 + Nominale spanning nullaststroom: ≤6mA zonnecontroller.
 
-### 4.3	DC-DC 5V 3A Power Supply Module Regulator Module 24V 12V 9V To 5V [Link](https://www.banggood.com/5pcs-DC-DC-5V-3A-Power-Supply-Module-Buck-Step-Down-Regulator-Module-24V-12V-9V-To-5V-Fixed-Output-p-1198421.html?p=6M18014358398201604L&cur_warehouse=CN)
+### DC-DC 5V 3A Power Supply Module Regulator Module 24V 12V 9V To 5V [Link](https://www.banggood.com/5pcs-DC-DC-5V-3A-Power-Supply-Module-Buck-Step-Down-Regulator-Module-24V-12V-9V-To-5V-Fixed-Output-p-1198421.html?p=6M18014358398201604L&cur_warehouse=CN)
 
 + Ingangsspanning: 7 - 26V 
 + Uitgangsspanning: 5V 
@@ -89,7 +90,7 @@ De PIR Sensor word gebruikt om te kijken of er een vogel in het vogelhuisje zit 
 + Bedrijfstemperatuur: -40 ℃ - 85 ℃ 
 + Afmetingen: 22,3 x 17 x 4,2 mm (L x B x H)
 
-### 4.4	18V 5A Solar Panel Monocrystalline [Link](https://www.amazon.com/Renogy-50W-Monocrystalline-Solar-Panel/dp/B00DVPPFDS)
+### 18V 5A Solar Panel Monocrystalline [Link](https://www.amazon.com/Renogy-50W-Monocrystalline-Solar-Panel/dp/B00DVPPFDS)
 
 + Output Cables: 1.12 ft  
 + Connectors: MC4 Connectors
