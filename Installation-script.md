@@ -1,5 +1,7 @@
 [Go back to Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
 
+Before starting to run this script you must be connected to the wifi `WildLifeCamera` with the password `WilfLifeCamera`. You will also need to be connected to the Raspberry Pi 4 with ssh
+
 1.  Download the included .zip file and extract it in the /home/pi folder on your Raspberry Pi.
 
 2.  Open a command line interface and type: `sudo chmod 777 installationscript.sh`
