@@ -35,7 +35,7 @@ Waarom file sharing en owncloud gebruiken
 Waarom wifi netwerk
 ### Script
 
-[Click here to go to installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
+[Click here to go to Installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
 
 ## Power supply
 
