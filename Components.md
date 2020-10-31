@@ -1,4 +1,3 @@
-# Onderdelen
 [Ga terug naar Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
 
 ## Raspberry Pi 4
