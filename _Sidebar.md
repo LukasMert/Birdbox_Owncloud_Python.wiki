@@ -7,5 +7,5 @@
   + [PIR Sensor ](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#pir-sensor-bewegingssensor)
   + [Voeding](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#voeding)
 + [Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
-+ [Installatie](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installatie)
-+ [Voeding](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
++ [Installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
++ [Power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
