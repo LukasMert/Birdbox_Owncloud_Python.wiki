@@ -12,8 +12,10 @@ I use owncloud because it is an easy and fast system. It would not have been use
 
 Owncloud is installed when the installation script is run.
 
+
 Do you want to install Owncloud separate you can follow the link below:
+
 https://www.avoiderrors.com/owncloud-10-raspberry-pi-3-raspbian-stretch/
 
-Waarom file sharing en owncloud gebruiken
+
 ## Wifi network
