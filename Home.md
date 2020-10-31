@@ -24,7 +24,7 @@ Click below to go to an extensive structure. Here you can find every connection
 [Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 
 ## Installation
-### The programm
+### The program
 
 Python programma korte beschrijving
 ### File sharing
