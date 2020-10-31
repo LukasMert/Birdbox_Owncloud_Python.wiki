@@ -19,7 +19,7 @@ Short listing:
 
 ## Structure
 
-Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
+Click below to go to an extensive structure. Here you can find every connection
 
 [Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 
