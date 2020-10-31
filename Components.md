@@ -7,7 +7,7 @@ The PIR Sensor and the camera module are also connected here.
  
 ![alt text](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg/300px-Raspberry_Pi_4_Model_B_-_Side.jpg "Raspberry Pi 4")
 
-The ** Operating System ** that is used is Raspios. This is a Linux distribution optimized for use on a raspberry pi. Raspios is a fork from Rasbian that can be run as a live system on an SD card
+The **Operating System** that is used is Raspios. This is a Linux distribution optimized for use on a raspberry pi. Raspios is a fork from Rasbian that can be run as a live system on an SD card
 
 ### Specificaties
 
