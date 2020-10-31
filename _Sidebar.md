@@ -12,4 +12,4 @@
   + [File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
   + [Wifi Network](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#wifi-network)
 + [Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-script)
-+ [Power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Power-supply)
++ [Power Supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Power-supply)
