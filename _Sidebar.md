@@ -8,4 +8,4 @@
   + [Voeding](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen#voeding)
 + [Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 + [Installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
-+ [Power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
++ [Power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Power-supply)
