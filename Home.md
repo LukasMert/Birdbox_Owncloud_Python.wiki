@@ -31,6 +31,7 @@ Python programma korte beschrijving
 ### File sharing
 [Click here to go to File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
 
+
 waaarom file sharing en owncloud gebruiken
 
 ### Wifi network
@@ -39,6 +40,7 @@ waaarom file sharing en owncloud gebruiken
 Waarom wifi netwerk
 ## Installation Script
 If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own BirdBox
+Hoe verander je je ssid en wachtwoord
 
 [Click here to go to Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-Script)
 
