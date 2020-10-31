@@ -9,5 +9,7 @@
 + [Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 + [Installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
   + [Python program](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#the-python-program)
-+ [Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-script)
+  + [File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
+  + [Wifi Network](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
++ [Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/wifi-network)
 + [Power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Power-supply)
