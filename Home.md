@@ -15,13 +15,13 @@ Short listing:
   + DC-DC 5V 3A Power Supply Module Buck Step Down Regulator Module 24V 12V 9V To 5V 
   + 18V 5A Solar Panel Monocrystalline
 
-[Click here to go to components](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Onderdelen)
+[Click here to go to components](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Components)
 
 ## Structure
 
 Korte beschrijving hoe is de installatie opgebouwd (schema, ...)
 
-[Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Opbouw)
+[Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 
 ## Installation
 ### The programm
@@ -35,8 +35,8 @@ Waarom file sharing en owncloud gebruiken
 Waarom wifi netwerk
 ### Script
 
-[Click here to go to installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installatie)
+[Click here to go to installation](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation)
 
 ## Power supply
 
-[Click here to go to power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Voeding)
+[Click here to go to power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/)
