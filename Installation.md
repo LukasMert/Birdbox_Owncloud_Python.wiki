@@ -1,4 +1,4 @@
-## The program
+## The Python program
 
 Python programma korte beschrijving
 ## File sharing
