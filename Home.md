@@ -38,9 +38,10 @@ waaarom file sharing en owncloud gebruiken
 
 Waarom wifi netwerk
 ## Installation Script
+If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own birdBox
 
 [Click here to go to Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-Script)
 
 ## Power supply
-
+Do you want to place your birdhouse somewhere in a forest where there is no power supply? Read the link made below to make this one for yourself.
 [Click here to go to power supply](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/)
