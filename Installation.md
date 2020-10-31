@@ -1,5 +1,6 @@
-## The Python program
 [Go back to Home](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki)
+
+## The Python program
 The programma is called `pythonscript.py`
 
 The program will ensure that the camera will record the images when the bird is in the birdhouse. He does this for 5 minutes because otherwise the film will be too long. If he is still in it after those 5 minutes, he will film again for 5 minutes. When the bird goes out, the recording will stop immediately. The images are stored on a USB stick.
