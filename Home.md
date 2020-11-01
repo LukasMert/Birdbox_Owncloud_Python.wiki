@@ -24,6 +24,7 @@ Click below to go to an extensive structure. Here you can find every connection
 ## Installation
 ### The program
 The program will ensure that the camera will record the images when the bird is in the birdbox. He does this for 5 minutes because otherwise the film will be too long. If he is still in it after those 5 minutes, he will film again for 5 minutes. When the bird goes out, the recording will stop immediately. The images are stored on a USB stick.
+
 [Click here to go to Python program](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#the-python-program)
 
 ### File sharing
