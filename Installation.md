@@ -27,9 +27,8 @@ Using WiFi has a number of advantages. You can connect wirelessly to a network. 
 
 You can change your wifi ssid and password in the file `/etc/hostapd/hostapd.conf`.
 
-ssid=NETWORK
-
-wpa_passphrase=PASSWORD
++ ssid=NETWORK
++ wpa_passphrase=PASSWORD
 
 Do you want to create your own wireless access point? Follow the link below.
 
