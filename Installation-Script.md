@@ -20,6 +20,6 @@ Before starting to run this script you must be **connected to the wifi** `WildLi
 
 9.  On your **left side** under **Admin** choose **Storage**.
 
-10.  Choose a Folder name, pick "local" at External storage and at Configuration typ: `/home/pi/Birdhouse/videos`.
+10.  Choose a Folder name, pick "local" at External storage and at Configuration typ: `/mnt/USBDrive`.
 
 11.  Go back to the ownCloud homepage and you will have your new folder where al your video's will be saved and synchronized.
