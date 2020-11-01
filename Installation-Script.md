@@ -8,7 +8,7 @@ Before starting to run this script you must be **connected to the wifi** `WildLi
 
 3.  Run the installation script by typing: `./installationscript.sh` and wait a very long time...
 
-4.  Go to `http://IpadresRaspberryPi/owncloud` and you will see a login screen from owncloud
+4.  Go to `http://IpadresRaspberryPi/owncloud` and you will see a login screen from owncloud. The ipadres we used is `192.168.50.1`. You can directly go to http://192.168.50.1/owncloud
 
 5.  First choose a **username** and **password** for your account and don't touch anything else.
 
