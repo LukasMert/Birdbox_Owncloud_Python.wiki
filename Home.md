@@ -32,9 +32,10 @@ Owncloud is a file sharing system. Here you can get your files from. I use owncl
 
 [Click here to read more about File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
 ### Wifi network
+Using WiFi has a number of advantages. You can connect wirelessly to a network. Because we do not always want to remove the USB stick from the bird's nest and do not want to plug in a network cable, WiFi is the best option, you can simply connect to the WiFi and then remove all the files via owncloud.
+
 [Click here to go to Wifi Network](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#wifi-network)
 
-Waarom wifi netwerk
 ## Installation Script
 If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own BirdBox
 Hoe verander je je ssid en wachtwoord
