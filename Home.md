@@ -28,11 +28,9 @@ The program will ensure that the camera will record the images when the bird is 
 [Click here to go to Python program](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#the-python-program)
 
 ### File sharing
-[Click here to go to File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
-
 Owncloud is a file sharing system. Here you can get your files from. I use owncloud because it is an easy and fast system. It would not have been user-friendly to remove the USB stick from the Raspberry Pi when it is in the bird box with maybe birds in it.
 
-
+[Click here to read more about File Sharing](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#file-sharing)
 ### Wifi network
 [Click here to go to Wifi Network](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation#wifi-network)
 
