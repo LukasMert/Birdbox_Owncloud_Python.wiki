@@ -10,6 +10,7 @@ In the Python program you will first mount the USB stick that you have inserted 
 
 ## File sharing
 ### Why Owncloud
+Owncloud is a file sharing system. Here you can get your files from.
 I use owncloud because it is an easy and fast system. It would not have been user-friendly to remove the USB stick from the Raspberry Pi when it is in the bird box with maybe birds in it.
 
 Owncloud is installed when the installation script is run.
