@@ -24,3 +24,7 @@ https://www.avoiderrors.com/owncloud-10-raspberry-pi-3-raspbian-stretch/
 ## Wifi network
 ### Why do we use a WiFi network?
 Using WiFi has a number of advantages. You can connect wirelessly to a network. Because we do not always want to remove the USB stick from the bird's nest and do not want to plug in a network cable, WiFi is the best option, you can simply connect to the WiFi and then remove all the files via owncloud.
+
+Do you want to create your own wireless access point? Follow the link below.
+
+https://thepi.io/how-to-use-your-raspberry-pi-as-a-wireless-access-point/
