@@ -21,3 +21,5 @@ https://www.avoiderrors.com/owncloud-10-raspberry-pi-3-raspbian-stretch/
 
 
 ## Wifi network
+### Why do we use a WiFi network?
+
