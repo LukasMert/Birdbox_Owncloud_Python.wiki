@@ -38,7 +38,7 @@ Using WiFi has a number of advantages. You can connect wirelessly to a network. 
 
 ## Installation Script
 If you want to try this project yourself, it is possible! follow the steps explained on the link below and you will create your own BirdBox
-Hoe verander je je ssid en wachtwoord
+
 
 [Click here to go to Installation Script](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Installation-Script)
 
