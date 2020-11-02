@@ -6,7 +6,7 @@ This is recorded and stored on an external data storage. You can also read this 
 Short listing:
 + Rasberry Pi 4
 + Camera module
-+ Pir sensor (motionsensor)
++ PIR sensor (motionsensor)
 + Power supply
   + Universal Power 12 Volt 7Ah Rechargable
   + 6V/12V 5A/10A Solar Controller PWM Charge Regulator
