@@ -17,7 +17,7 @@ Short listing:
 
 ## Structure
 
-Click below to go to an extensive structure. Here you can find every connection
+Click below to go to an extensive structure. Here you can find every connection i used
 
 [Click here to go to Structure](https://github.com/LukasMert/Birbox_Owncloud_Python/wiki/Structure)
 
